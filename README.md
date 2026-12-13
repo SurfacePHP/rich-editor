@@ -1,15 +1,40 @@
-# SurfacePHP RichEditor
+<p align="center">
+  <a href="https://github.com/SurfacePHP/surface"><img src="docs/banner.svg" alt="SurfacePHP Rich Text Editor" width="100%"></a>
+</p>
 
-Native structured rich text editor. Install `surfacephp/rich-editor` from a private Composer repository
-and rebuild your native app. The package selects the NSH `rich-editor`
-feature through Composer metadata. It requires a feature-aware SurfacePHP SDK.
+<p align="center"><strong>Edit a structured document in a native rich text view.</strong></p>
+
+<p align="center">
+  <a href="#installation">Installation</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="src/RichEditor.php">PHP API</a> ·
+  <a href="https://github.com/SurfacePHP/surface/blob/main/docs/plugins.md">Plugin guide</a> ·
+  <a href="LICENSE">MIT</a>
+</p>
+
+## Installation
+
+```sh
+composer require surfacephp/rich-editor
+```
+
+Rebuild with a SurfacePHP SDK that supports `rich-editor`.
+
+## Usage
+
+Mount the editor and inspect changes as the user types:
 
 ```php
 use Surface\RichEditor\RichEditor;
 
-RichEditor::view('document');
+$editor = RichEditor::view('article', onChange: static function ($change): void {
+    print_r($change);
+});
 ```
+
+<details>
+<summary>API notes and limitations</summary>
 
 Use a document array for initial content. Read the current document with RichEditor::document after mounting.
 
-Use the returned node in your SurfacePHP component tree.
+</details>
