@@ -5,6 +5,10 @@
 <p align="center"><strong>Edit a structured document in a native rich text view.</strong></p>
 
 <p align="center">
+  <a href="https://packagist.org/packages/surfacephp/rich-editor"><img alt="Packagist downloads" src="https://img.shields.io/packagist/dt/surfacephp/rich-editor?style=flat-square&amp;logo=packagist"></a>
+</p>
+
+<p align="center">
   <a href="#installation">Installation</a> ·
   <a href="#usage">Usage</a> ·
   <a href="src/RichEditor.php">PHP API</a> ·
